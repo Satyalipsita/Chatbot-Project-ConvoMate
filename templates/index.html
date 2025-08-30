@@ -1,0 +1,41 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flask Chatbot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo"></div>
+        <div class="title">
+          <h1> Driems Polytechnic Chatbot</h1>
+          <p class="subtitle">Welcome To Driems Polytechnic</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="chat">
+      <div id="messages" class="messages" aria-live="polite"></div>
+
+      <form id="chat-form" class="composer" autocomplete="off">
+        <input id="user-input" type="text" placeholder="Type your message..." aria-label="Message" />
+        <button type="submit" class="send">Send</button>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Built with <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer">Flask</a>.
+        Edit <code>data/kb.json</code> to teach the bot new answers.
+      </p>
+    </footer>
+  </div>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

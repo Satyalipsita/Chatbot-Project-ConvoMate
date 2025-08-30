@@ -1,0 +1,64 @@
+[
+  [
+  {
+    "q": "What can you do?",
+    "a": "I can answer simple FAQs, greet you, and tell date/time. You can also teach me by editing data/kb.json."
+  },
+  {
+    "q": "How do I add new answers?",
+    "a": "Open data/kb.json and append objects like {\"q\": \"your question\", \"a\": \"the answer\"}. Then restart the server."
+  },
+  {
+    "q": "How to run this project?",
+    "a": "Install requirements, run: python app.py, then open http://localhost:5000 in your browser."
+  },
+  {
+    "q": "Who created you?",
+    "a": "I came from a demo built during a chat with an AI helper."
+  },
+  {
+    "q": "What is DRIEMS Polytechnic?",
+    "a": "DRIEMS Polytechnic is a premier technical institution in Cuttack, Odisha, offering diploma programs in engineering. It focuses on practical learning and is approved by AICTE and affiliated with SCTE&VT, Odisha."
+  },
+  {
+    "q": "What courses are available?",
+    "a": "DRIEMS Polytechnic offers diploma programs in Mechanical Engineering, Civil Engineering, Electrical Engineering, Electronics & Telecommunication Engineering, Computer Science & Engineering, and Automobile Engineering."
+  },
+  {
+    "q": "How to get admission?",
+    "a": "Admissions are through the Diploma Entrance Test (DET) conducted by SCTE&VT, Odisha. Eligible candidates need 10th standard with at least 35% marks. Apply online via the DET portal or visit driemspolytechnic.org."
+  },
+  {
+    "q": "What is the fee structure?",
+    "a": "The fee structure varies by branch and includes tuition and hostel charges. Check driemspolytechnic.org or call +91-671-2595061 for the latest details."
+  },
+  {
+    "q": "What facilities are available?",
+    "a": "DRIEMS offers labs, a library, hostels, sports facilities, a canteen, Wi-Fi, transportation, medical services, and training centers."
+  },
+  {
+    "q": "What is the placement record?",
+    "a": "The Training & Placement Cell facilitates recruitment by companies like Tata Steel, L&T, Wipro, and Mahindra, with pre-placement training for diploma holders."
+  },
+  {
+    "q": "How to contact DRIEMS Polytechnic?",
+    "a": "Contact at Tangi, Cuttack, Odisha, India. Phone: +91-671-2595061, Email: driemscuttack@gmail.com, or visit driemspolytechnic.org."
+  },
+  {
+    "q": "What events are held?",
+    "a": "DRIEMS organizes technical fests, cultural programs, sports meets, and workshops. Check driemspolytechnic.org for updates."
+  },
+  {
+    "q": "Who are the faculty?",
+    "a": "DRIEMS has experienced faculty in various fields. Visit the 'Faculty' section on driemspolytechnic.org for profiles."
+  },
+  {
+    "q": "What time is it?",
+    "a": "It's currently 09:30 AM IST on Saturday, August 30, 2025."
+  },
+  {
+    "q": "Goodbye",
+    "a": "Thank you for chatting! Visit driemspolytechnic.org for more info."
+  }
+]
+]
